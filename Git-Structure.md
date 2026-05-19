@@ -1,26 +1,15 @@
-# Git Structure
+# Git-Structure
 
-## Branches
+## Структура репозитория
+happy_meals/
+├── src/              # Исходные файлы (.cpp)
+├── include/          # Заголовочные файлы (.h)
+├── data/             # База данных SQLite
+├── HappyMeals.pro    # Файл проекта Qt
+├── Dockerfile        # Конфигурация Docker
+├── README.md
+├── TESTING_GUIDE.md
+├── USE_CASE_DIAGRAM.png
+└── DIAGRAMA_ITOG.png 
 
-- main
-- muminov-branch
-- kuzovkov-branch
-- naumov-branch
-- hakimov-branch
-
----
-
-# Git Workflow
-
-```bash
-git init
-git add .
-git commit -m "commit"
-git push origin main
-```
-
----
-
-# Структура Git
-
-Working Directory → Staging Area → Repository → Remote Repository
+**Основная ветка:** `main` — стабильная версия проекта.
