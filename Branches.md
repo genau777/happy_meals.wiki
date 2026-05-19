@@ -1,8 +1,12 @@
-# Основная
-git checkout -b main
+### 3. **Branches**
 
-# Индивидуальные ветки (по фамилиям со скрина)
-git checkout -b Kuzykov-GIT
-git checkout -b Hakimov-serv
-git checkout -b Muminov-docs
-git checkout -b Naumov-client
+```markdown
+# Branches
+
+## Ветки проекта
+
+- `main` — основная стабильная ветка
+- `Kuzykov-GIT` — Git-структура и документация
+- `Hakimov-serv` — сервер + БД + авторизация
+- `Muminov-docs` — документация и Wiki
+- `Naumov-client` — клиент + UseCase + Docker
