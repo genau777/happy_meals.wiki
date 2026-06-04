@@ -25,13 +25,12 @@
 - [Git-Structure](Git-Structure)
 - [Docker](Docker)
 - [Branches](Branches)
-- [Стратегия тестирование](Стратегия тестирование)
 - [UseCase](UseCase)
 - [Doxygen](Doxygen)
 - [Git-Image](Git-Image)
 - [Сервер БД](Server-BD)
 - [Клиент](Client)
-
+- [Клиент](Client)
 ---
 
 # Ход работы (обновляйте по датам из таблицы)
