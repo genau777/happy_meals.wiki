@@ -25,7 +25,7 @@
 - [Git-Structure](Git-Structure)
 - [Docker](Docker)
 - [Branches](Branches)
-- [Стратегия тестирование]
+- [Стратегия тестирование](Стратегия тестирование)
 - [UseCase](UseCase)
 - [Doxygen](Doxygen)
 - [Git-Image](Git-Image)
