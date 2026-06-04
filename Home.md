@@ -27,7 +27,6 @@
 - [Branches](Branches)
 - [UseCase](UseCase)
 - [Doxygen](Doxygen)
-- [Git-Image](Git-Image)
 - [Сервер БД](Server-BD)
 - [Клиент](Client)
 - [[Стратегия тестирование]]
