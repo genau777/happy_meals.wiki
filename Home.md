@@ -29,7 +29,7 @@
 - [Doxygen](Doxygen)
 - [Сервер БД](Server-BD)
 - [Клиент](Client)
-- [Стратегия тестирование]https://docs.google.com/spreadsheets/d/1Ch-sQPNn4axL2aJlhu1zaFUClJ14GVU4ll30977qSaU/edit?usp=sharing
+- [Стратегия тестирование](https://docs.google.com/spreadsheets/d/1Ch-sQPNn4axL2aJlhu1zaFUClJ14GVU4ll30977qSaU/edit?usp=sharing)
 ---
 
 # Ход работы (обновляйте по датам из таблицы)
